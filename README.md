@@ -66,10 +66,11 @@ We tested various architectures for feature extraction and steganalysis:
 
 - Abhishek Kumar Singh
 - Ashritha Rachuri
+- Geethika
 - Sai Krishna
 - Samuel Blessington
 - Sowmith Chella
-- Geethika
+
 
 ---
 
