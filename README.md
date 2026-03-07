@@ -61,7 +61,7 @@ We tested various architectures for feature extraction and steganalysis:
 
 ---
 
-## 👨‍💻 Team Members (Alphabetical Order)
+## 👨‍💻 Team Members
 
 - Abhishek Kumar Singh
 - Ashritha Rachuri
