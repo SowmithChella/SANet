@@ -1,5 +1,4 @@
-# SANet
-# SANet
+
 An end-to-end system that detects **hidden data in audio streams** by combining **compressed speech analysis** and **deep learning** using advanced neural network architectures.
 
 ## 🧩 Architecture & Workflow
