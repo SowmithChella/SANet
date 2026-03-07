@@ -5,7 +5,7 @@ An end-to-end system that detects **hidden data in audio streams** by combining 
 ## 🧩 Architecture & Workflow
 
 ![Architecture Diagram](./samples/Architecture.png)
-![Workflow Diagram](./samples/workflow.jpg)
+![Workflow Diagram](./samples/workflow.png)
 
 ---
 
