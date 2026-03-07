@@ -1,0 +1,91 @@
+# ============================================================
+# SANet Backend Requirements
+# Flask-based Audio Steganography Detection API
+# Python 3.8+
+# ============================================================
+
+# --- Web Framework ---
+Flask>=2.3.0
+Werkzeug>=2.3.0
+
+# --- Deep Learning ---
+torch>=2.0.0
+torchvision>=0.15.0
+
+# --- Audio Processing ---
+librosa>=0.10.0
+soundfile>=0.12.1
+audioread>=3.0.0
+
+# --- Audio Feature Extraction ---
+python-speech-features>=0.6
+scipy>=1.10.0
+
+# --- Data Processing ---
+numpy>=1.24.0,<2.0.0  # Keep below 2.0 for compatibility
+
+# --- Visualization ---
+matplotlib>=3.7.0
+
+# --- CORS Support (if needed for frontend) ---
+flask-cors>=4.0.0
+
+# --- System Utilities ---
+# (pathlib is built-in in Python 3.4+)
+
+# ============================================================
+# Optional Performance Improvements
+# ============================================================
+
+# Faster audio loading
+# resampy>=0.4.2
+
+# Accelerated computing
+# numba>=0.57.0
+
+# ============================================================
+# Development Dependencies (Optional)
+# ============================================================
+
+# Testing
+# pytest>=7.4.0
+# pytest-flask>=1.2.0
+
+# Code Quality
+# black>=23.0.0
+# flake8>=6.0.0
+
+# ============================================================
+# IMPORTANT NOTES
+# ============================================================
+
+# 1. FFmpeg must be installed separately (system-level):
+#    Ubuntu/Debian: sudo apt-get install ffmpeg
+#    macOS: brew install ffmpeg
+#    Windows: Download from https://ffmpeg.org/
+
+# 2. For GPU support, install PyTorch with CUDA:
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# 3. Google Colab users: Most packages pre-installed except:
+#    !pip install python-speech-features flask-cors
+
+# 4. Minimum System Requirements:
+#    - Python 3.8+
+#    - 4GB RAM (8GB recommended)
+#    - FFmpeg installed
+
+# ============================================================
+# Installation Instructions
+# ============================================================
+
+# Basic installation:
+#   pip install -r requirements.txt
+
+# With GPU support (CUDA 11.8):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#   pip install -r requirements.txt
+
+# Development mode:
+#   pip install -r requirements.txt
+#   pip install pytest pytest-flask black flake8

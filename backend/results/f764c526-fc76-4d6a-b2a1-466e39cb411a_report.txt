@@ -1,0 +1,3 @@
+Prediction: Steganographic Audio
+Confidence: 1.000
+File: C:\Users\insta\OneDrive\Desktop\SANet\backend\results\English1_seg0002_gsm_cover.wav
